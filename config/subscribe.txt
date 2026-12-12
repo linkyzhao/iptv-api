@@ -6,15 +6,10 @@
 
 
 
-
-[WHITELIST]https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv6.m3u
-https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u
+https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv6.m3u
 https://raw.githubusercontent.com/yuanzl77/IPTV/main/live.m3u
 https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u
-https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u
 https://raw.githubusercontent.com/kimwang1978/collect-txt/main/live_lite.txt
-https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv6.m3u
-https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u
 https://raw.githubusercontent.com/Ftindy/IPTV-URL/main/IPV6.m3u
 
 # 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
